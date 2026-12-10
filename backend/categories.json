@@ -33,5 +33,27 @@
       "macro counting guide",
       "healthy eating on a budget"
     ]
+  },
+  {
+    "slug": "mobility-guides",
+    "name": "Mobility & Stretching",
+    "keywords": [
+      "mobility for lifters",
+      "stretching routine guide",
+      "hip mobility exercises",
+      "shoulder mobility routine",
+      "daily stretching guide"
+    ]
+  },
+  {
+    "slug": "fitness-myths",
+    "name": "Fitness Myths Debunked",
+    "keywords": [
+      "fitness myths debunked",
+      "soreness vs growth myth",
+      "spot reduction myth",
+      "cardio vs weights myth",
+      "supplement myths"
+    ]
   }
 ]

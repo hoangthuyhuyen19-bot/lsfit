@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'nutrition',
       description: 'Nutrition Basics articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Mobility & Stretching',
+      slug: 'mobility-guides',
+      description: 'Mobility & Stretching articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Fitness Myths Debunked',
+      slug: 'fitness-myths',
+      description: 'Fitness Myths Debunked articles and buying advice',
+    },
   ],
 };
 
