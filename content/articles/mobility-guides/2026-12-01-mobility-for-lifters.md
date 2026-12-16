@@ -6,7 +6,7 @@ category: "mobility-guides"
 author: "LSFit Coaches"
 date: "2026-12-01"
 tags: ["mobility", "stretching", "routine"]
-featuredImage: "https://images.unsplash.com/photo-1601422407692-ec4eeec1d9b3?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxzdHJldGNoaW5nJTIwbW9iaWxpdHklMjBmaXRuZXNzfGVufDB8MHx8fDE3OTY5MjE5MTB8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/mobility-guides/seed_eb47aae2f6.jpg"
 ---
 
 # Mobility for Lifters: The 10-Minute Routine

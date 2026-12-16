@@ -7,7 +7,7 @@ author: "LSFit Coaches"
 date: "2026-12-02"
 tags: ["myths", "evidence", "training"]
 rating: 4.0
-featuredImage: "https://images.unsplash.com/photo-1562771379-eafdca7a02f8?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxzdHJldGNoaW5nJTIwbW9iaWxpdHklMjBmaXRuZXNzfGVufDB8MHx8fDE3OTY5MjE5MTB8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/fitness-myths/seed_e51ffac103.jpg"
 ---
 
 # Five Fitness Myths That Refuse to Die

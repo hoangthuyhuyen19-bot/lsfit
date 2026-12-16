@@ -8,7 +8,7 @@ date: "2026-12-08"
 tags: ["dumbbells", "home gym", "review", "strength"]
 rating: 4.6
 price: "from £149"
-featuredImage: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxkdW1iYmVsbHMlMjBob21lJTIwZ3ltfGVufDB8MHx8fDE3OTY5MTc0MTd8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gear-reviews/seed_d01a3696da.jpg"
 pinned: true
 ---
 

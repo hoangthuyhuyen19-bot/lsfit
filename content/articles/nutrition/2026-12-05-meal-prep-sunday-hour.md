@@ -6,7 +6,7 @@ category: "nutrition"
 author: "LSFit Coaches"
 date: "2026-12-05"
 tags: ["meal prep", "nutrition", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1758875569334-27579a49ed0b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwzfHxmaXRuZXNzJTIwdHJhaW5pbmd8ZW58MHwwfHx8MTc5NjkxODkwN3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/nutrition/seed_7bd62686bc.jpg"
 ---
 
 # Meal Prep for Fitness: The Sunday Hour

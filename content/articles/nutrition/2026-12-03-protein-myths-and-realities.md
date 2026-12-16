@@ -6,7 +6,7 @@ category: "nutrition"
 author: "LSFit Coaches"
 date: "2026-12-03"
 tags: ["protein", "nutrition", "guide"]
-featuredImage: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwdHJhaW5pbmd8ZW58MHwwfHx8MTc5NjkxODkwN3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/nutrition/seed_4b647659d3.jpg"
 ---
 
 # Protein Myths and Realities: A Practical Guide

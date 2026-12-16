@@ -8,7 +8,7 @@ date: "2026-12-06"
 tags: ["treadmill", "cardio", "home gym", "review"]
 rating: 4.2
 price: "from £299"
-featuredImage: "https://images.unsplash.com/photo-1607962837359-5e7e89f86776?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwdHJhaW5pbmd8ZW58MHwwfHx8MTc5NjkxODkwN3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gear-reviews/seed_1a7ea25098.jpg"
 ---
 
 # Home Treadmills: What £300-£1000 Actually Buys

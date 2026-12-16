@@ -6,7 +6,7 @@ category: "training-guides"
 author: "LSFit Coaches"
 date: "2026-12-09"
 tags: ["strength training", "beginner", "programme", "plan"]
-featuredImage: "https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxkdW1iYmVsbHMlMjBob21lJTIwZ3ltfGVufDB8MHx8fDE3OTY5MTc0MTd8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/training-guides/seed_987fd46926.jpg"
 ---
 
 # Beginner Strength Training: Your First 12 Weeks

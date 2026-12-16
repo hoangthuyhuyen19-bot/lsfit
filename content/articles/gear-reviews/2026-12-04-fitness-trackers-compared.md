@@ -8,7 +8,7 @@ date: "2026-12-04"
 tags: ["fitness trackers", "wearables", "review"]
 rating: 4.0
 price: "from £45"
-featuredImage: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxmaXRuZXNzJTIwdHJhaW5pbmd8ZW58MHwwfHx8MTc5NjkxODkwN3ww&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/gear-reviews/seed_e9f377e3f8.jpg"
 ---
 
 # Fitness Trackers Compared: Do They Improve Training?
