@@ -23,8 +23,8 @@ export const homepageConfig = {
   },
 
   categoryMapping: {
-    destinations: ["gear","review"],
-    guides: ["training","guide","nutrition"],
+    destinations: ["gear-review","head-to-head","best-fitness"],
+    guides: ["guide","training","mobility"],
   },
 
   autoDetection: {
@@ -34,27 +34,27 @@ export const homepageConfig = {
   },
 
   copy: {
-    heroSubtitle: 'Train Smarter at Home',
-    heroFallbackDescription: 'Gear reviews, training plans and nutrition basics that actually work.',
-    heroCtaText: 'Read The Guide',
+    heroSubtitle: 'Trusted Reviews & Honest Verdicts',
+    heroFallbackDescription: 'Independent reviews and comparisons from LSFit.',
+    heroCtaText: 'Read The Review',
 
-    featuredEyebrow: 'Most Read',
-    featuredTitle: 'Most Read This Week',
+    featuredEyebrow: "What's Hot",
+    featuredTitle: 'Featured Reviews',
 
-    destinationsEyebrow: 'Kit',
-    destinationsTitle: 'Fitness Gear Reviews',
-    destinationsSubtitle: 'Home gym equipment, tested and compared',
+    destinationsEyebrow: 'Head-to-Head',
+    destinationsTitle: 'Comparisons & Verdicts',
+    destinationsSubtitle: 'Best Fitness Picks tested side by side, priced honestly',
 
-    guidesEyebrow: 'Train',
-    guidesTitle: 'Training Guides',
+    guidesEyebrow: 'Decide',
+    guidesTitle: 'Buying Guides',
 
     latestEyebrow: 'Fresh',
-    latestTitle: 'Latest Fitness Articles',
+    latestTitle: 'Latest Reviews & Comparisons',
 
-    emptyStateTitle: 'Warming Up',
-    emptyStateDescription: 'Fresh training guides are on the mat. Back shortly.',
+    emptyStateTitle: 'Reviews In Progress',
+    emptyStateDescription: 'Our review bench is working on the next batch of comparisons.',
 
-    newsletterTitle: 'Get Fitter, Not Overwhelmed',
-    newsletterDescription: 'Workouts, gear picks and nutrition basics',
+    newsletterTitle: 'Don\'t Buy The Wrong One',
+    newsletterDescription: 'Weekly verdicts, price checks and new comparisons',
   },
 };

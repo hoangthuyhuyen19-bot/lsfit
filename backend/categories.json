@@ -1,59 +1,66 @@
-[
-  {
-    "slug": "gear-reviews",
-    "name": "Fitness Gear Reviews",
-    "keywords": [
-      "best home treadmill",
-      "adjustable dumbbells review",
-      "home gym equipment review",
-      "fitness tracker comparison",
-      "budget home gym guide",
-      "resistance band review"
-    ]
-  },
-  {
-    "slug": "training-guides",
-    "name": "Training Guides",
-    "keywords": [
-      "beginner strength training",
-      "workout plan guide",
-      "hypertrophy training guide",
-      "home workout plan",
-      "progressive overload guide",
-      "full body workout routine"
-    ]
-  },
-  {
-    "slug": "nutrition",
-    "name": "Nutrition Basics",
-    "keywords": [
-      "protein intake guide",
-      "meal prep for fitness",
-      "creatine guide",
-      "macro counting guide",
-      "healthy eating on a budget"
-    ]
-  },
-  {
-    "slug": "mobility-guides",
-    "name": "Mobility & Stretching",
-    "keywords": [
-      "mobility for lifters",
-      "stretching routine guide",
-      "hip mobility exercises",
-      "shoulder mobility routine",
-      "daily stretching guide"
-    ]
-  },
-  {
-    "slug": "fitness-myths",
-    "name": "Fitness Myths Debunked",
-    "keywords": [
-      "fitness myths debunked",
-      "soreness vs growth myth",
-      "spot reduction myth",
-      "cardio vs weights myth",
-      "supplement myths"
-    ]
-  }
-]
+{
+  "market": "UK",
+  "industry": "fitness gear and training",
+  "rss_sources": [
+    "https://www.nerdfitness.com/feed/",
+    "https://www.muscleandfitness.com/feed/",
+    "https://www.boxrox.com/feed/"
+  ],
+  "categories": [
+    {
+      "slug": "gear-reviews",
+      "name": "Gear Reviews",
+      "keywords": [
+        "training shoe review",
+        "home gym gear review",
+        "best budget dumbbells",
+        "gym gear worth the money",
+        "lifting belt review"
+      ]
+    },
+    {
+      "slug": "best-fitness-picks",
+      "name": "Best Fitness Picks",
+      "keywords": [
+        "best home gym setup",
+        "best value fitness gear",
+        "best protein picks",
+        "best budget treadmill",
+        "best fitness tracker picks"
+      ]
+    },
+    {
+      "slug": "training-guides",
+      "name": "Training Guides",
+      "keywords": [
+        "beginner strength guide",
+        "training frequency guide",
+        "home workout guide",
+        "progressive overload guide",
+        "recovery guide"
+      ]
+    },
+    {
+      "slug": "gear-head-to-head",
+      "name": "Gear Head-to-Head",
+      "keywords": [
+        "treadmill vs treadmill comparison",
+        " adjustable dumbbell comparison",
+        "resistance band vs weights",
+        "fitness app comparison",
+        "tracker vs tracker comparison"
+      ]
+    },
+    {
+      "slug": "mobility-guides",
+      "name": "Mobility Guides",
+      "keywords": [
+        "mobility routine guide",
+        "desk worker mobility guide",
+        "stretching guide",
+        "mobility tools worth it",
+        "warm up guide"
+      ]
+    }
+  ]
+}

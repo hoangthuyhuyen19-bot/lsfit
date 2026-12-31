@@ -16,37 +16,36 @@ export const siteConfig: SiteConfig = {
   categories: [
     {
       id: 'category-1',
-      name: 'Fitness Gear Reviews',
+      name: 'Gear Reviews',
       slug: 'gear-reviews',
-      description: 'Fitness Gear Reviews articles and buying advice',
+      description: 'Training gear reviewed under real load',
     },
     {
       id: 'category-2',
-      name: 'Training Guides',
-      slug: 'training-guides',
-      description: 'Training Guides articles and buying advice',
+      name: 'Best Fitness Picks',
+      slug: 'best-fitness-picks',
+      description: 'Top training picks by goal and budget',
     },
     {
       id: 'category-3',
-      name: 'Nutrition Basics',
-      slug: 'nutrition',
-      description: 'Nutrition Basics articles and buying advice',
+      name: 'Training Guides',
+      slug: 'training-guides',
+      description: 'Programmes that survive contact with real life',
     },
     {
       id: 'category-4',
-      name: 'Mobility & Stretching',
-      slug: 'mobility-guides',
-      description: 'Mobility & Stretching articles and buying advice',
+      name: 'Gear Head-to-Head',
+      slug: 'gear-head-to-head',
+      description: 'Fitness equipment compared spec for spec',
     },
     {
       id: 'category-5',
-      name: 'Fitness Myths Debunked',
-      slug: 'fitness-myths',
-      description: 'Fitness Myths Debunked articles and buying advice',
+      name: 'Mobility Guides',
+      slug: 'mobility-guides',
+      description: 'Mobility work that earns its time',
     },
   ],
 };
-
 
 /** 分类 slug → 展示名（文章卡片/标签等处避免直接显示 slug） */
 export function categoryName(slug: string): string {
